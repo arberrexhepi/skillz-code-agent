@@ -21,6 +21,7 @@ BASE_RUNTIME_PROVIDER_CATALOG: Dict[str, Dict[str, Any]] = {
             "gpt-6.2-terra",
             "gpt-6.2-sol",
             "gpt-6.2-astra",
+            "gpt-6.3-astra"
         ],
         "notes": "Uses the Responses API. Any compatible OpenAI model string is allowed.",
     },
@@ -39,6 +40,7 @@ BASE_RUNTIME_PROVIDER_CATALOG: Dict[str, Dict[str, Any]] = {
             "gpt-6.2-terra",
             "gpt-6.2-sol",
             "gpt-6.2-astra",
+            "gpt-6.3-astra"
         ],
         "notes": (
             "Uses the locally installed Codex CLI and its ChatGPT-managed subscription session. "
